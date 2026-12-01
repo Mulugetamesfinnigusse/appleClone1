@@ -88,6 +88,12 @@ h2 {
   background-size: cover;
   height: 580px;
 }
+.servant-icon{
+  padding:180px 0 180px;
+}
+.watch-trailer a{
+  color:#171BEE;
+}
 .airpod-container {
   background-image: url(../images/home/air-pods.jpg);
   background-position: bottom;
