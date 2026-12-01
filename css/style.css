@@ -45,3 +45,9 @@ img {
   padding: 4px 0;
   border-bottom: 1px solid #4b4b4b;
 }
+.iphone-pro a:hover {
+    opacity: 0;
+}
+.iphone-pro p,h2 {
+  color: white;
+}
