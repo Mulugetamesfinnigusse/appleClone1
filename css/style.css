@@ -53,6 +53,13 @@ img {
 }
 
 /* section-three styling goes here */
+.third-wrapper{
+background-image: url(../images/home/iphone11-bg.jpg);
+background-position: center;
+background-size: cover;
+background-repeat: no-repeat;
+height:580px;
+}
 
 /* section-four styling goes here */
 
