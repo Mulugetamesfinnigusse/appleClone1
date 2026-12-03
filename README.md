@@ -1,15 +1,18 @@
 # Apple Clone Project
 
 ## Description
+
 A collaborative project to recreate Apple's website using HTML, CSS, Bootstrap, and JavaScript as part of our group learning exercise.
 
 ## Features
+
 - Responsive navigation bar
 - Homepage design
 - Product sections
 - Responsive layout
 
 ## Technologies Used
+
 - HTML5
 - CSS3
 - JavaScript
@@ -28,6 +31,7 @@ A collaborative project to recreate Apple's website using HTML, CSS, Bootstrap, 
 3. Open index.html in your browser.
 
 ## Contributors
+
 - Abera Gidi
 - Beza Mekonnen
 - Betelhem Endale
@@ -35,5 +39,9 @@ A collaborative project to recreate Apple's website using HTML, CSS, Bootstrap, 
 - Fisseha Zenawi
 
 ## License
+
 This project is for educational purposes.
 
+## Contributors
+
+- Mulugeta Mesfin
